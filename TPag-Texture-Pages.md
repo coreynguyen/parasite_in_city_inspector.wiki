@@ -380,6 +380,6 @@ def export_sprite_frames(sprite, tpag_list, textures, output_dir):
 
 ## See Also
 
-- [[Chunk Reference](https://claude.ai/chat/Chunk-Reference.md)](Chunk-Reference.md) - SPRT, BGND, FONT structures
-- [[Room Structure](https://claude.ai/chat/Room-Structure.md)](Room-Structure.md) - How tiles use backgrounds
-- [[File Format Overview](https://claude.ai/chat/File-Format-Overview.md)](File-Format-Overview.md) - General format info
+- [[Chunk Reference](Chunk-Reference.md)](Chunk-Reference.md) - SPRT, BGND, FONT structures
+- [[Room Structure](Room-Structure.md)](Room-Structure.md) - How tiles use backgrounds
+- [[File Format Overview](File-Format-Overview.md)](File-Format-Overview.md) - General format info
