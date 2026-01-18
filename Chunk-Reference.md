@@ -124,7 +124,7 @@ Bit | Flag | Description
 0x30    4     ptr32   instances_ptr   Pointer to instances list
 0x34    4     ptr32   tiles_ptr       Pointer to tiles list
 </code></pre>
-<p>See <a href="https://claude.ai/chat/Room-Structure.md">Room Structure</a> for detailed breakdown.</p>
+<p>See <a href="Room-Structure.md">Room Structure</a> for detailed breakdown.</p>
 <hr>
 <h2>FONT - Fonts</h2>
 <p>Bitmap font definitions.</p>
@@ -256,9 +256,9 @@ Bit | Flag | Description
 <hr>
 <h2>See Also</h2>
 <ul>
-<li><a href="https://claude.ai/chat/File-Format-Overview.md">File Format Overview</a></li>
-<li><a href="https://claude.ai/chat/Room-Structure.md">Room Structure</a></li>
-<li><a href="https://claude.ai/chat/TPAG-Texture-Pages.md">TPAG Texture Pages</a></li>
+<li><a href="File-Format-Overview.md">File Format Overview</a></li>
+<li><a href="Room-Structure.md">Room Structure</a></li>
+<li><a href="TPAG-Texture-Pages.md">TPAG Texture Pages</a></li>
 </ul></body></html><!--EndFragment-->
 </body>
 </html># Chunk Reference
@@ -644,7 +644,7 @@ Offset  Size  Type    Field           Description
 0x34    4     ptr32   tiles_ptr       Pointer to tiles list
 ```
 
-See [[Room Structure](https://claude.ai/chat/Room-Structure.md)](Room-Structure.md) for detailed breakdown.
+See [[Room Structure](Room-Structure.md)](Room-Structure.md) for detailed breakdown.
 
 ---
 
@@ -839,6 +839,6 @@ Offset  Size  Type    Field       Description
 
 ## See Also
 
-- [[File Format Overview](https://claude.ai/chat/File-Format-Overview.md)](File-Format-Overview.md)
-- [[Room Structure](https://claude.ai/chat/Room-Structure.md)](Room-Structure.md)
-- [[TPAG Texture Pages](https://claude.ai/chat/TPAG-Texture-Pages.md)](TPAG-Texture-Pages.md)
+- [[File Format Overview](File-Format-Overview.md)](File-Format-Overview.md)
+- [[Room Structure](Room-Structure.md)](Room-Structure.md)
+- [[TPAG Texture Pages](TPAG-Texture-Pages.md)](TPAG-Texture-Pages.md)
