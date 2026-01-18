@@ -33,11 +33,11 @@ Welcome to the Game Maker Asset Viewer documentation wiki. This wiki provides co
 
 | Page | Description |
 |------|-------------|
-| [[File Format Overview](https://claude.ai/chat/File-Format-Overview.md)](File-Format-Overview.md) | Introduction to data.win structure |
-| [[Chunk Reference](https://claude.ai/chat/Chunk-Reference.md)](Chunk-Reference.md) | Detailed specification of all chunks |
-| [[TPAG Texture Pages](https://claude.ai/chat/TPAG-Texture-Pages.md)](TPAG-Texture-Pages.md) | Texture atlas mapping system |
-| [[Room Structure](https://claude.ai/chat/Room-Structure.md)](Room-Structure.md) | Room/level format details |
-| [[Sprite Animation](https://claude.ai/chat/Sprite-Animation.md)](Sprite-Animation.md) | Sprite frame system |
+| [[File Format Overview](File-Format-Overview.md)](File-Format-Overview.md) | Introduction to data.win structure |
+| [[Chunk Reference](Chunk-Reference.md)](Chunk-Reference.md) | Detailed specification of all chunks |
+| [[TPAG Texture Pages](TPAG-Texture-Pages.md)](TPAG-Texture-Pages.md) | Texture atlas mapping system |
+| [[Room Structure](Room-Structure.md)](Room-Structure.md) | Room/level format details |
+| [[Sprite Animation](Sprite-Animation.md)](Sprite-Animation.md) | Sprite frame system |
 
 ---
 
